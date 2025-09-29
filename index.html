@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Aroma - Sabores Auténticos</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="fixed-top">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#inicio">
+                    <i class="fas fa-coffee"></i> Café Aroma
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#inicio">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#servicios">Servicios</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#galeria">Galería</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#horarios">Horarios</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacto">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero-section">
+            <div class="hero-overlay">
+                <div class="container h-100">
+                    <div class="row h-100 align-items-center">
+                        <div class="col-lg-6">
+                            <h1 class="hero-title">Bienvenidos a Café Aroma</h1>
+                            <p class="hero-subtitle">Donde cada taza cuenta una historia de sabor y tradición</p>
+                            <a href="#servicios" class="btn btn-primary btn-lg cta-button">
+                                Descubre Nuestros Sabores
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicios" class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 text-center mb-5">
+                        <h2 class="section-title">Nuestros Servicios</h2>
+                        <p class="section-subtitle">Experiencias gastronómicas únicas para cada momento del día</p>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="service-card card h-100">
+                            <div class="card-body text-center">
+                                <i class="fas fa-sun service-icon"></i>
+                                <h4 class="card-title">Desayunos</h4>
+                                <p class="card-text">Comienza tu día con nuestros desayunos frescos y nutritivos. Desde tostadas artesanales hasta smoothies energizantes.</p>
+                                <ul class="service-list">
+                                    <li>Tostadas con aguacate</li>
+                                    <li>Granola con frutas</li>
+                                    <li>Huevos benedictinos</li>
+                                    <li>Smoothies naturales</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="service-card card h-100">
+                            <div class="card-body text-center">
+                                <i class="fas fa-utensils service-icon"></i>
+                                <h4 class="card-title">Almuerzos</h4>
+                                <p class="card-text">Platos principales elaborados con ingredientes frescos y locales. Sabores que satisfacen y nutren tu cuerpo.</p>
+                                <ul class="service-list">
+                                    <li>Ensaladas gourmet</li>
+                                    <li>Sandwiches artesanales</li>
+                                    <li>Sopas del día</li>
+                                    <li>Platos mediterráneos</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="service-card card h-100">
+                            <div class="card-body text-center">
+                                <i class="fas fa-coffee service-icon"></i>
+                                <h4 class="card-title">Cafés Especiales</h4>
+                                <p class="card-text">Una selección premium de granos de café de origen, preparados por nuestros baristas especializados.</p>
+                                <ol class="service-list">
+                                    <li>Espresso colombiano</li>
+                                    <li>Cappuccino artístico</li>
+                                    <li>Latte con leches vegetales</li>
+                                    <li>Cold brew especial</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 text-center mb-5">
+                        <h2 class="section-title">Galería de Sabores</h2>
+                        <p class="section-subtitle">Una muestra visual de nuestras creaciones culinarias</p>
+                    </div>
+                </div>
+                <div class="row gallery-grid">
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="gallery-item">
+                            <div class="gallery-placeholder">
+                                <i class="fas fa-coffee gallery-icon"></i>
+                                <p>Espresso Perfecto</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="gallery-item">
+                            <div class="gallery-placeholder">
+                                <i class="fas fa-bread-slice gallery-icon"></i>
+                                <p>Tostadas Artesanales</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="gallery-item">
+                            <div class="gallery-placeholder">
+                                <i class="fas fa-leaf gallery-icon"></i>
+                                <p>Ensaladas Frescas</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="gallery-item">
+                            <div class="gallery-placeholder">
+                                <i class="fas fa-ice-cream gallery-icon"></i>
+                                <p>Postres Caseros</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="gallery-item">
+                            <div class="gallery-placeholder">
+                                <i class="fas fa-glass-cheers gallery-icon"></i>
+                                <p>Bebidas Especiales</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-4">
+                        <div class="gallery-item">
+                            <div class="gallery-placeholder">
+                                <i class="fas fa-hamburger gallery-icon"></i>
+                                <p>Sandwiches Gourmet</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="horarios" class="py-5 bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 text-center mb-5">
+                        <h2 class="section-title">Información General</h2>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-6 mb-4">
+                        <article class="info-card">
+                            <h3>Horarios de Atención</h3>
+                            <table class="table table-striped">
+                                <thead>
+                                    <tr>
+                                        <th>Día</th>
+                                        <th>Horario</th>
+                                        <th>Servicios</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Lunes - Viernes</td>
+                                        <td>7:00 AM - 8:00 PM</td>
+                                        <td>Desayuno, Almuerzo, Café</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Sábado</td>
+                                        <td>8:00 AM - 9:00 PM</td>
+                                        <td>Brunch, Almuerzo, Café</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Domingo</td>
+                                        <td>9:00 AM - 6:00 PM</td>
+                                        <td>Brunch, Café</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Feriados</td>
+                                        <td>10:00 AM - 4:00 PM</td>
+                                        <td>Menú especial</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </article>
+                    </div>
+                    <div class="col-lg-6 mb-4">
+                        <article class="info-card">
+                            <h3>Precios Principales</h3>
+                            <table class="table table-hover">
+                                <thead>
+                                    <tr>
+                                        <th>Categoría</th>
+                                        <th>Precio Desde</th>
+                                        <th>Precio Hasta</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Desayunos</td>
+                                        <td>$8.000</td>
+                                        <td>$15.000</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Almuerzos</td>
+                                        <td>$12.000</td>
+                                        <td>$25.000</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Cafés</td>
+                                        <td>$3.500</td>
+                                        <td>$8.000</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Postres</td>
+                                        <td>$5.000</td>
+                                        <td>$12.000</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12 text-center mb-5">
+                        <h2 class="section-title">Contáctanos</h2>
+                        <p class="section-subtitle">Nos encantaría escucharte y responder todas tus preguntas</p>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-8 mx-auto">
+                        <form class="contact-form">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="nombre" class="form-label">Nombre Completo *</label>
+                                    <input type="text" class="form-control" id="nombre" name="nombre" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="email" class="form-label">Correo Electrónico *</label>
+                                    <input type="email" class="form-control" id="email" name="email" required>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="telefono" class="form-label">Teléfono</label>
+                                    <input type="tel" class="form-control" id="telefono" name="telefono">
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="asunto" class="form-label">Asunto *</label>
+                                    <select class="form-control" id="asunto" name="asunto" required>
+                                        <option value="">Selecciona un asunto</option>
+                                        <option value="reserva">Reserva de mesa</option>
+                                        <option value="evento">Eventos privados</option>
+                                        <option value="catering">Servicio de catering</option>
+                                        <option value="sugerencia">Sugerencias</option>
+                                        <option value="otro">Otro</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="mensaje" class="form-label">Mensaje *</label>
+                                <textarea class="form-control" id="mensaje" name="mensaje" rows="5" 
+                                          placeholder="Cuéntanos cómo podemos ayudarte..." required></textarea>
+                            </div>
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-primary btn-lg">
+                                    <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-light py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-3">
+                    <h5><i class="fas fa-coffee"></i> Café Aroma</h5>
+                    <p>Sabores auténticos que despiertan tus sentidos todos los días.</p>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Calle 123 #45-67, Centro</p>
+                        <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                        <p><i class="fas fa-envelope"></i> info@cafearoma.com</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-3">
+                    <h5>Enlaces Rápidos</h5>
+                    <ul class="footer-links">
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#galeria">Galería</a></li>
+                        <li><a href="#horarios">Horarios</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-3">
+                    <h5>Síguenos</h5>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank" class="social-link">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://whatsapp.com" target="_blank" class="social-link">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="https://youtube.com" target="_blank" class="social-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-3">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p>&copy; 2025 Café Aroma. Todos los derechos reservados. Desarrollado como proyecto académico.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
